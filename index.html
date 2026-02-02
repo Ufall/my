@@ -1,0 +1,1696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Puja - Will You Be My Valentine? 💕</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --rose-50: #fff1f2;
+            --rose-100: #ffe4e6;
+            --rose-300: #fda4af;
+            --rose-400: #fb7185;
+            --rose-500: #f43f5e;
+            --rose-600: #e11d48;
+            --rose-700: #be123c;
+            --rose-900: #881337;
+            --pink-400: #f472b6;
+            --pink-500: #ec4899;
+            --gold: #d4af37;
+            --cream: #fef9f3;
+            --pastel-pink: #FFB3D9;
+            --pastel-purple: #E6B3FF;
+            --pastel-blue: #B3D9FF;
+            --pastel-peach: #FFD4B3;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Crimson Text', serif;
+            background: 
+                radial-gradient(circle at 15% 25%, rgba(255, 179, 217, 0.4) 0%, transparent 40%),
+                radial-gradient(circle at 85% 75%, rgba(230, 179, 255, 0.4) 0%, transparent 40%),
+                radial-gradient(circle at 50% 50%, rgba(179, 217, 255, 0.3) 0%, transparent 50%),
+                linear-gradient(135deg, #fff0f5 0%, #ffe4f0 25%, #fff5fa 50%, #ffe9f5 75%, #fff0f8 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        /* Animated background gradient orbs */
+        body::before {
+            content: '';
+            position: fixed;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: 
+                radial-gradient(circle at 30% 40%, rgba(255, 179, 217, 0.2) 0%, transparent 25%),
+                radial-gradient(circle at 70% 60%, rgba(230, 179, 255, 0.2) 0%, transparent 25%);
+            animation: gradient-shift 20s ease infinite;
+            z-index: 0;
+        }
+        
+        @keyframes gradient-shift {
+            0%, 100% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+            50% {
+                transform: translate(5%, 5%) rotate(180deg);
+            }
+        }
+        
+        /* Cute floating elements */
+        body::after {
+            content: '';
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            background-image: 
+                radial-gradient(circle, rgba(255, 182, 193, 0.1) 2px, transparent 2px),
+                radial-gradient(circle, rgba(221, 160, 221, 0.1) 1px, transparent 1px);
+            background-size: 50px 50px, 30px 30px;
+            background-position: 0 0, 25px 25px;
+            pointer-events: none;
+            z-index: 0;
+            animation: float-pattern 30s linear infinite;
+        }
+        
+        @keyframes float-pattern {
+            0% {
+                background-position: 0 0, 25px 25px;
+            }
+            100% {
+                background-position: 50px 50px, 75px 75px;
+            }
+        }
+
+        /* Floating hearts background */
+        .hearts-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .heart {
+            position: absolute;
+            font-size: 24px;
+            opacity: 0;
+            animation: float-up 15s infinite;
+            filter: drop-shadow(0 2px 8px rgba(255, 105, 180, 0.4));
+        }
+
+        @keyframes float-up {
+            0% {
+                transform: translateY(100vh) rotate(0deg) scale(1);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.8;
+            }
+            50% {
+                transform: translateY(50vh) rotate(180deg) scale(1.2);
+                opacity: 0.9;
+            }
+            90% {
+                opacity: 0.8;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg) scale(0.8);
+                opacity: 0;
+            }
+        }
+
+        /* Main container */
+        .container {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Header section */
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            animation: fade-in-down 1s ease-out;
+        }
+
+        @keyframes fade-in-down {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .main-heart {
+            font-size: 90px;
+            display: inline-block;
+            animation: cute-bounce 2s ease-in-out infinite;
+            filter: drop-shadow(0 8px 20px rgba(255, 105, 180, 0.4));
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.5), rgba(255, 182, 193, 0.3));
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 25px 35px;
+            border-radius: 50%;
+            border: 2px solid rgba(255, 255, 255, 0.7);
+            box-shadow: 
+                0 12px 40px rgba(255, 105, 180, 0.3),
+                inset 0 2px 4px rgba(255, 255, 255, 0.9);
+        }
+
+        @keyframes cute-bounce {
+            0%, 100% {
+                transform: translateY(0) scale(1);
+            }
+            25% {
+                transform: translateY(-15px) scale(1.05);
+            }
+            50% {
+                transform: translateY(0) scale(1);
+            }
+            75% {
+                transform: translateY(-8px) scale(1.02);
+            }
+        }
+
+        h1 {
+            font-family: 'Caveat', cursive;
+            font-size: clamp(3rem, 7vw, 5.5rem);
+            font-weight: 700;
+            background: linear-gradient(135deg, #ff69b4, #ff1493, #ff69b4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin: 20px 0;
+            line-height: 1.2;
+            letter-spacing: 2px;
+            animation: gradient-text 3s ease infinite;
+            background-size: 200% auto;
+        }
+        
+        @keyframes gradient-text {
+            0%, 100% {
+                background-position: 0% center;
+            }
+            50% {
+                background-position: 100% center;
+            }
+        }
+
+        .subtitle {
+            font-family: 'Caveat', cursive;
+            font-size: clamp(1.4rem, 3.5vw, 2.2rem);
+            color: #ff69b4;
+            font-weight: 600;
+            margin-top: 10px;
+            animation: subtle-glow 2s ease-in-out infinite;
+        }
+        
+        @keyframes subtle-glow {
+            0%, 100% {
+                text-shadow: 0 0 10px rgba(255, 105, 180, 0.3);
+            }
+            50% {
+                text-shadow: 0 0 20px rgba(255, 105, 180, 0.5);
+            }
+        }
+
+        /* Card section */
+        .card {
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(25px) saturate(180%);
+            -webkit-backdrop-filter: blur(25px) saturate(180%);
+            border-radius: 40px;
+            padding: 60px 40px;
+            box-shadow: 
+                0 15px 50px rgba(255, 105, 180, 0.2),
+                inset 0 2px 4px rgba(255, 255, 255, 1),
+                inset 0 -2px 4px rgba(255, 182, 193, 0.2);
+            margin-bottom: 40px;
+            animation: fade-in-up 1s ease-out 0.3s both;
+            border: 3px solid rgba(255, 255, 255, 0.8);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        /* Cute corner decorations */
+        .card::after {
+            content: '✨💕✨';
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 24px;
+            animation: twinkle 2s ease-in-out infinite;
+        }
+        
+        @keyframes twinkle {
+            0%, 100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 0.7;
+                transform: scale(1.1);
+            }
+        }
+        
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+            animation: glass-shine 4s infinite;
+        }
+        
+        @keyframes glass-shine {
+            0% {
+                left: -100%;
+            }
+            50%, 100% {
+                left: 100%;
+            }
+        }
+
+        @keyframes fade-in-up {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .letter {
+            font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+            line-height: 1.9;
+            color: #ff1493;
+            text-align: center;
+            margin-bottom: 40px;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.4), rgba(255, 240, 250, 0.3));
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            padding: 35px;
+            border-radius: 30px;
+            border: 2px solid rgba(255, 255, 255, 0.7);
+            box-shadow: 
+                inset 0 2px 4px rgba(255, 255, 255, 0.8),
+                0 8px 25px rgba(255, 105, 180, 0.15);
+        }
+
+        .letter p {
+            margin-bottom: 20px;
+        }
+
+        .highlight {
+            color: #ff1493;
+            font-weight: 700;
+            font-style: italic;
+            text-shadow: 0 2px 10px rgba(255, 105, 180, 0.3);
+        }
+
+        /* Reasons section */
+        .reasons {
+            margin: 50px 0;
+        }
+
+        .reasons h2 {
+            font-family: 'Caveat', cursive;
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            background: linear-gradient(135deg, #ff1493, #ff69b4, #ff1493);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% auto;
+            animation: gradient-text 3s ease infinite;
+            text-align: center;
+            margin-bottom: 40px;
+            background-color: linear-gradient(135deg, rgba(255, 255, 255, 0.4), rgba(255, 240, 250, 0.3));
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            padding: 25px;
+            border-radius: 30px;
+            border: 2px solid rgba(255, 255, 255, 0.7);
+            box-shadow: 
+                inset 0 2px 4px rgba(255, 255, 255, 0.9),
+                0 8px 25px rgba(255, 105, 180, 0.15);
+            display: inline-block;
+            width: 100%;
+            font-weight: 700;
+        }
+        
+        .reason-card h3 {
+            font-family: 'Caveat', cursive;
+            font-size: 2rem;
+            background: linear-gradient(135deg, #ff1493, #ff69b4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .reason-card p {
+            color: #ff1493;
+            line-height: 1.7;
+            font-weight: 500;
+        }
+
+        .reasons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .reason-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.6), rgba(255, 240, 245, 0.5));
+            backdrop-filter: blur(20px) saturate(150%);
+            -webkit-backdrop-filter: blur(20px) saturate(150%);
+            padding: 35px;
+            border-radius: 30px;
+            border: 2px solid rgba(255, 255, 255, 0.7);
+            box-shadow: 
+                0 10px 30px rgba(255, 105, 180, 0.15),
+                inset 0 2px 4px rgba(255, 255, 255, 0.9);
+            transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            animation: fade-in-up 1s ease-out both;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .reason-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 182, 193, 0.3) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        
+        .reason-card:hover::before {
+            opacity: 1;
+        }
+
+        .reason-card:nth-child(1) { animation-delay: 0.5s; }
+        .reason-card:nth-child(2) { animation-delay: 0.6s; }
+        .reason-card:nth-child(3) { animation-delay: 0.7s; }
+        .reason-card:nth-child(4) { animation-delay: 0.8s; }
+        .reason-card:nth-child(5) { animation-delay: 0.9s; }
+        .reason-card:nth-child(6) { animation-delay: 1s; }
+
+        .reason-card:hover {
+            transform: translateY(-12px) rotate(2deg) scale(1.05);
+            box-shadow: 
+                0 20px 50px rgba(255, 105, 180, 0.3),
+                inset 0 2px 4px rgba(255, 255, 255, 1);
+            border-color: rgba(255, 182, 193, 0.9);
+            background: linear-gradient(135deg, rgba(255, 240, 245, 0.7), rgba(255, 255, 255, 0.6));
+        }
+        
+        .reason-icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+            display: block;
+            animation: icon-bounce 2s ease-in-out infinite;
+            filter: drop-shadow(0 4px 8px rgba(255, 105, 180, 0.3));
+        }
+        
+        @keyframes icon-bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .reason-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .reason-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--rose-700);
+            margin-bottom: 10px;
+        }
+
+        .reason-card p {
+            color: #6b2424;
+            line-height: 1.6;
+        }
+
+        /* Button section */
+        .button-section {
+            text-align: center;
+            margin: 60px 0 40px;
+            animation: fade-in-up 1s ease-out 1.1s both;
+        }
+
+        .question {
+            font-family: 'Caveat', cursive;
+            font-size: clamp(2.2rem, 5vw, 3.5rem);
+            background: linear-gradient(135deg, #ff1493, #ff69b4, #ff1493);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% auto;
+            animation: gradient-text 3s ease infinite;
+            margin-bottom: 40px;
+            font-weight: 700;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            font-family: 'Caveat', cursive;
+            font-size: 1.8rem;
+            font-weight: 700;
+            padding: 22px 55px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.3);
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .btn-yes {
+            background: linear-gradient(135deg, #ff69b4, #ff1493, #ff69b4);
+            background-size: 200% auto;
+            border: 3px solid rgba(255, 255, 255, 0.6);
+            color: white;
+            box-shadow: 
+                0 10px 35px rgba(255, 105, 180, 0.5),
+                inset 0 2px 4px rgba(255, 255, 255, 0.5),
+                0 0 20px rgba(255, 105, 180, 0.3);
+            animation: button-glow 2s ease-in-out infinite;
+        }
+        
+        @keyframes button-glow {
+            0%, 100% {
+                box-shadow: 
+                    0 10px 35px rgba(255, 105, 180, 0.5),
+                    inset 0 2px 4px rgba(255, 255, 255, 0.5),
+                    0 0 20px rgba(255, 105, 180, 0.3);
+            }
+            50% {
+                box-shadow: 
+                    0 10px 35px rgba(255, 105, 180, 0.7),
+                    inset 0 2px 4px rgba(255, 255, 255, 0.7),
+                    0 0 30px rgba(255, 105, 180, 0.5);
+            }
+        }
+        
+        .btn-yes::before {
+            content: '✨';
+            position: absolute;
+            top: 50%;
+            left: -30px;
+            transform: translateY(-50%);
+            font-size: 20px;
+            animation: sparkle-move 2s ease-in-out infinite;
+        }
+        
+        .btn-yes::after {
+            content: '✨';
+            position: absolute;
+            top: 50%;
+            right: -30px;
+            transform: translateY(-50%);
+            font-size: 20px;
+            animation: sparkle-move 2s ease-in-out infinite;
+            animation-delay: 1s;
+        }
+        
+        @keyframes sparkle-move {
+            0%, 100% {
+                opacity: 1;
+                transform: translateY(-50%) scale(1);
+            }
+            50% {
+                opacity: 0.5;
+                transform: translateY(-50%) scale(1.3);
+            }
+        }
+        
+        .btn-yes:hover {
+            transform: scale(1.15) rotate(-2deg);
+            background-position: 100% center;
+            box-shadow: 
+                0 15px 45px rgba(255, 105, 180, 0.6),
+                inset 0 2px 4px rgba(255, 255, 255, 0.7),
+                0 0 40px rgba(255, 105, 180, 0.5);
+        }
+
+        .btn-no {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            color: #ff69b4;
+            border: 3px solid rgba(255, 182, 193, 0.7);
+            box-shadow: 
+                0 8px 25px rgba(255, 105, 180, 0.2),
+                inset 0 2px 4px rgba(255, 255, 255, 0.9);
+        }
+
+        .btn-no:hover {
+            background: rgba(255, 240, 245, 0.7);
+            transform: scale(0.95) rotate(2deg);
+            box-shadow: 
+                0 6px 20px rgba(255, 105, 180, 0.25),
+                inset 0 2px 4px rgba(255, 255, 255, 1);
+        }
+
+        /* Success popup */
+        .popup {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            animation: fade-in 0.3s ease-out;
+        }
+
+        @keyframes fade-in {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .popup-content {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.7), rgba(255, 240, 250, 0.6));
+            backdrop-filter: blur(30px) saturate(200%);
+            -webkit-backdrop-filter: blur(30px) saturate(200%);
+            padding: 70px 50px;
+            border-radius: 40px;
+            text-align: center;
+            max-width: 550px;
+            margin: 20px;
+            animation: popup-bounce 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            box-shadow: 
+                0 30px 70px rgba(255, 105, 180, 0.4),
+                inset 0 2px 4px rgba(255, 255, 255, 1);
+            border: 3px solid rgba(255, 255, 255, 0.9);
+            position: relative;
+        }
+        
+        .popup-content::before {
+            content: '✨';
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            font-size: 30px;
+            animation: twinkle 1.5s ease-in-out infinite;
+        }
+        
+        .popup-content::after {
+            content: '✨';
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 30px;
+            animation: twinkle 1.5s ease-in-out infinite;
+            animation-delay: 0.75s;
+        }
+        
+        @keyframes popup-bounce {
+            0% {
+                transform: scale(0.3) rotate(-5deg);
+                opacity: 0;
+            }
+            50% {
+                transform: scale(1.1) rotate(2deg);
+            }
+            70% {
+                transform: scale(0.95) rotate(-1deg);
+            }
+            100% {
+                transform: scale(1) rotate(0deg);
+                opacity: 1;
+            }
+        }
+
+        .popup-hearts {
+            font-size: 70px;
+            margin-bottom: 25px;
+            animation: cute-bounce 1s ease-in-out infinite;
+        }
+
+        .popup h2 {
+            font-family: 'Caveat', cursive;
+            font-size: 3.5rem;
+            background: linear-gradient(135deg, #ff1493, #ff69b4, #ff1493);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% auto;
+            animation: gradient-text 2s ease infinite;
+            margin-bottom: 25px;
+            font-weight: 700;
+        }
+
+        .popup p {
+            font-size: 1.4rem;
+            color: #ff1493;
+            line-height: 1.7;
+            font-weight: 600;
+        }
+
+        /* Fireworks */
+        .firework {
+            position: fixed;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9999;
+        }
+
+        @keyframes firework-explode {
+            0% {
+                transform: translate(0, 0) scale(1);
+                opacity: 1;
+            }
+            100% {
+                transform: translate(var(--tx), var(--ty)) scale(0);
+                opacity: 0;
+            }
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--rose-600);
+            font-style: italic;
+            animation: fade-in-up 1s ease-out 1.2s both;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .card {
+                padding: 40px 25px;
+            }
+            
+            .reasons-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+        
+        /* Multi-page structure */
+        .page {
+            display: none;
+            animation: page-fade-in 0.8s ease-out;
+        }
+        
+        .page.active {
+            display: block;
+        }
+        
+        @keyframes page-fade-in {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Quote styles */
+        .quote-section {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.5), rgba(255, 240, 250, 0.4));
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            padding: 45px;
+            border-radius: 35px;
+            border: 2px solid rgba(255, 255, 255, 0.8);
+            box-shadow: 
+                0 10px 40px rgba(255, 105, 180, 0.2),
+                inset 0 2px 4px rgba(255, 255, 255, 1);
+            margin: 30px 0;
+            text-align: center;
+            position: relative;
+        }
+        
+        .quote-section::before {
+            content: '"';
+            position: absolute;
+            top: -25px;
+            left: 25px;
+            font-family: 'Caveat', cursive;
+            font-size: 150px;
+            background: linear-gradient(135deg, #ff69b4, #ff1493);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            opacity: 0.3;
+            line-height: 1;
+        }
+        
+        .quote-text {
+            font-family: 'Crimson Text', serif;
+            font-size: clamp(1.3rem, 3vw, 1.9rem);
+            background: linear-gradient(135deg, #ff1493, #ff69b4, #ff1493);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% auto;
+            animation: gradient-text 3s ease infinite;
+            font-style: italic;
+            line-height: 1.9;
+            font-weight: 600;
+        }
+        
+        /* Timeline styles */
+        .timeline {
+            position: relative;
+            padding: 40px 0;
+        }
+        
+        .timeline-item {
+            background: rgba(255, 255, 255, 0.35);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 
+                0 8px 24px rgba(225, 29, 72, 0.12),
+                inset 0 1px 1px rgba(255, 255, 255, 0.8);
+            margin-bottom: 25px;
+            animation: slide-in-left 0.6s ease-out both;
+        }
+        
+        .timeline-item:nth-child(even) {
+            animation: slide-in-right 0.6s ease-out both;
+        }
+        
+        @keyframes slide-in-left {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes slide-in-right {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .timeline-item h3 {
+            font-family: 'Caveat', cursive;
+            font-size: 2.2rem;
+            background: linear-gradient(135deg, #ff1493, #ff69b4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .timeline-item p {
+            color: #4a1c1c;
+            font-size: 1.2rem;
+            line-height: 1.7;
+        }
+        
+        /* Promise cards */
+        .promise-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .promise-card {
+            background: rgba(255, 255, 255, 0.35);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            padding: 35px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 
+                0 8px 24px rgba(225, 29, 72, 0.12),
+                inset 0 1px 1px rgba(255, 255, 255, 0.8);
+            text-align: center;
+            transition: all 0.4s ease;
+            animation: fade-in-up 1s ease-out both;
+        }
+        
+        .promise-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 
+                0 15px 40px rgba(244, 63, 94, 0.25),
+                inset 0 1px 1px rgba(255, 255, 255, 1);
+        }
+        
+        .promise-icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+        
+        .promise-card h3 {
+            font-family: 'Caveat', cursive;
+            font-size: 2rem;
+            background: linear-gradient(135deg, #ff1493, #ff69b4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .promise-card p {
+            color: #6b2424;
+            line-height: 1.6;
+            font-size: 1.1rem;
+        }
+        
+        /* Final message */
+        .final-message {
+            text-align: center;
+            padding: 60px 30px;
+        }
+        
+        .final-message h2 {
+            font-family: 'Caveat', cursive;
+            font-size: clamp(3rem, 6vw, 5rem);
+            background: linear-gradient(135deg, #ff1493, #ff69b4, #ff1493);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% auto;
+            animation: gradient-text 3s ease infinite;
+            margin-bottom: 30px;
+            line-height: 1.3;
+            font-weight: 700;
+        }
+        
+        .final-message .big-heart {
+            font-size: 100px;
+            margin: 30px 0;
+            animation: heartbeat 1.5s infinite;
+        }
+        
+        /* ============================================
+           MOBILE RESPONSIVE STYLES
+           ============================================ */
+        
+        /* Tablet and smaller screens */
+        @media (max-width: 768px) {
+            .card {
+                padding: 40px 25px;
+                border-radius: 30px;
+            }
+            
+            .card::after {
+                font-size: 18px;
+                top: 15px;
+                right: 15px;
+            }
+            
+            .reasons-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .buttons {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 320px;
+                padding: 18px 40px;
+                font-size: 1.6rem;
+            }
+            
+            .main-heart {
+                font-size: 70px;
+                padding: 20px 28px;
+            }
+            
+            h1 {
+                font-size: clamp(2.5rem, 8vw, 4rem);
+                margin: 15px 0;
+            }
+            
+            .subtitle {
+                font-size: clamp(1.2rem, 4vw, 1.8rem);
+            }
+            
+            .letter {
+                padding: 25px 20px;
+                font-size: 1.1rem;
+            }
+            
+            .quote-section {
+                padding: 30px 20px;
+                border-radius: 25px;
+            }
+            
+            .quote-section::before {
+                font-size: 100px;
+                top: -15px;
+                left: 15px;
+            }
+            
+            .quote-text {
+                font-size: clamp(1.2rem, 4vw, 1.6rem);
+            }
+            
+            .reason-card {
+                padding: 25px 20px;
+            }
+            
+            .reason-icon {
+                font-size: 40px;
+            }
+            
+            .reason-card h3 {
+                font-size: 1.7rem;
+            }
+            
+            .reason-card p {
+                font-size: 1rem;
+            }
+            
+            .reasons h2 {
+                font-size: clamp(2rem, 6vw, 3rem);
+                padding: 20px 15px;
+            }
+            
+            .question {
+                font-size: clamp(2rem, 6vw, 3rem);
+                margin-bottom: 30px;
+            }
+            
+            .timeline-item {
+                padding: 25px 20px;
+            }
+            
+            .timeline-item h3 {
+                font-size: 1.9rem;
+            }
+            
+            .timeline-item p {
+                font-size: 1.1rem;
+            }
+            
+            .promise-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .promise-card {
+                padding: 28px 20px;
+            }
+            
+            .promise-icon {
+                font-size: 45px;
+            }
+            
+            .promise-card h3 {
+                font-size: 1.8rem;
+            }
+            
+            .promise-card p {
+                font-size: 1.05rem;
+            }
+            
+            .final-message {
+                padding: 40px 20px;
+            }
+            
+            .final-message h2 {
+                font-size: clamp(2.5rem, 7vw, 4rem);
+            }
+            
+            .final-message .big-heart {
+                font-size: 80px;
+            }
+            
+            .popup-content {
+                padding: 50px 30px;
+                max-width: 90%;
+                border-radius: 30px;
+            }
+            
+            .popup-hearts {
+                font-size: 60px;
+            }
+            
+            .popup h2 {
+                font-size: 2.8rem;
+            }
+            
+            .popup p {
+                font-size: 1.2rem;
+            }
+            
+            .popup-content::before,
+            .popup-content::after {
+                font-size: 24px;
+                top: 10px;
+            }
+            
+            .popup-content::before {
+                left: 10px;
+            }
+            
+            .popup-content::after {
+                right: 10px;
+            }
+            
+            footer {
+                padding: 30px 20px;
+                font-size: 0.95rem;
+            }
+            
+            .container {
+                padding: 30px 15px;
+            }
+            
+            header {
+                margin-bottom: 40px;
+            }
+        }
+        
+        /* Extra small mobile screens */
+        @media (max-width: 480px) {
+            .main-heart {
+                font-size: 60px;
+                padding: 18px 24px;
+            }
+            
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .card {
+                padding: 30px 20px;
+            }
+            
+            .letter {
+                padding: 20px 15px;
+                font-size: 1.05rem;
+            }
+            
+            .btn {
+                font-size: 1.5rem;
+                padding: 16px 35px;
+                max-width: 280px;
+            }
+            
+            .btn-yes::before,
+            .btn-yes::after {
+                display: none;
+            }
+            
+            .quote-section {
+                padding: 25px 15px;
+            }
+            
+            .quote-text {
+                font-size: 1.2rem;
+            }
+            
+            .reason-card {
+                padding: 20px 15px;
+            }
+            
+            .reason-card h3 {
+                font-size: 1.6rem;
+            }
+            
+            .reasons h2 {
+                font-size: 2rem;
+                padding: 18px 12px;
+            }
+            
+            .question {
+                font-size: 2rem;
+            }
+            
+            .popup-content {
+                padding: 40px 25px;
+            }
+            
+            .popup h2 {
+                font-size: 2.5rem;
+            }
+            
+            .popup p {
+                font-size: 1.1rem;
+            }
+        }
+        
+        /* Tablet landscape orientation */
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .reasons-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .promise-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        /* Touch device optimizations */
+        @media (hover: none) and (pointer: coarse) {
+            /* Make buttons larger for easier tapping */
+            .btn {
+                padding: 20px 45px;
+                font-size: 1.7rem;
+                min-height: 60px;
+            }
+            
+            /* Disable hover effects on touch devices */
+            .reason-card:hover {
+                transform: none;
+            }
+            
+            /* Add active/tap effects instead */
+            .reason-card:active {
+                transform: translateY(-5px) scale(1.02);
+            }
+            
+            .btn-yes:active {
+                transform: scale(1.1);
+            }
+            
+            .btn-no:active {
+                transform: scale(0.95);
+            }
+            
+            /* Reduce mouse sparkle effect on touch devices */
+            body {
+                cursor: default;
+            }
+        }
+        
+        /* Landscape mobile optimization */
+        @media (max-width: 768px) and (orientation: landscape) {
+            .main-heart {
+                font-size: 50px;
+                padding: 15px 20px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+                margin: 10px 0;
+            }
+            
+            .subtitle {
+                font-size: 1rem;
+            }
+            
+            header {
+                margin-bottom: 30px;
+            }
+            
+            .card {
+                padding: 30px 20px;
+            }
+            
+            .final-message .big-heart {
+                font-size: 60px;
+                margin: 20px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating hearts background -->
+    <div class="hearts-bg" id="heartsContainer"></div>
+
+    <div class="container">
+        <!-- PAGE 1: Initial Question -->
+        <div class="page active" id="page1">
+            <header>
+                <div class="main-heart">💖</div>
+                <h1>For Puja</h1>
+                <p class="subtitle">A special question for someone extraordinary</p>
+            </header>
+
+            <div class="card">
+                <div class="letter">
+                    <p>Dear <span class="highlight">Puja</span>,</p>
+                    <p>From the moment you walked into my life, everything changed. Your smile became my favorite sight, your laugh my favorite sound, and your happiness my greatest wish.</p>
+                    <p>Every moment with you feels like a beautiful dream I never want to wake up from.</p>
+                </div>
+
+                <div class="quote-section">
+                    <p class="quote-text">
+                        "In all the world, there is no heart for me like yours. In all the world, there is no love for you like mine."
+                    </p>
+                </div>
+
+                <div class="reasons">
+                    <h2>Why You're Special to Me ✨</h2>
+                    <div class="reasons-grid">
+                        <div class="reason-card">
+                            <span class="reason-icon">😊</span>
+                            <h3>Your Beautiful Smile</h3>
+                            <p>Your smile lights up my entire world and makes even the darkest days bright.</p>
+                        </div>
+                        <div class="reason-card">
+                            <span class="reason-icon">💭</span>
+                            <h3>Our Deep Connection</h3>
+                            <p>Talking to you feels like coming home. You understand me like no one else ever has.</p>
+                        </div>
+                        <div class="reason-card">
+                            <span class="reason-icon">🌟</span>
+                            <h3>You're Simply Amazing</h3>
+                            <p>Your kindness, intelligence, and beauty inspire me every single day.</p>
+                        </div>
+                        <div class="reason-card">
+                            <span class="reason-icon">❤️</span>
+                            <h3>How You Make Me Feel</h3>
+                            <p>With you, I feel complete. You bring out the best version of myself.</p>
+                        </div>
+                        <div class="reason-card">
+                            <span class="reason-icon">🎭</span>
+                            <h3>Your Authentic Self</h3>
+                            <p>I love how genuine you are. You're beautifully, perfectly you.</p>
+                        </div>
+                        <div class="reason-card">
+                            <span class="reason-icon">✨</span>
+                            <h3>Our Future Together</h3>
+                            <p>I dream of all the adventures we'll share and memories we'll create.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quote-section">
+                    <p class="quote-text">
+                        "I love you not only for what you are, but for what I am when I am with you."
+                    </p>
+                </div>
+
+                <div class="button-section">
+                    <p class="question">Puja, will you be my Valentine? 💕</p>
+                    <div class="buttons">
+                        <button class="btn btn-yes" id="yesBtn">YES! 💖</button>
+                        <button class="btn btn-no" id="noBtn">Let me think... 😊</button>
+                    </div>
+                </div>
+            </div>
+
+            <footer>
+            </footer>
+        </div>
+
+        <!-- PAGE 2: After saying YES -->
+        <div class="page" id="page2">
+            <header>
+                <div class="main-heart">💕💖💕</div>
+                <h1>You Said Yes!</h1>
+                <p class="subtitle">You just made me the happiest person alive</p>
+            </header>
+
+            <div class="card">
+                <div class="final-message">
+                    <h2>Thank You, Puja! 🎉</h2>
+                    <div class="big-heart">❤️</div>
+                    <div class="letter">
+                        <p>I can't even begin to describe how happy you've made me. This Valentine's Day is already the best one ever, and we haven't even celebrated yet!</p>
+                    </div>
+                </div>
+
+                <div class="quote-section">
+                    <p class="quote-text">
+                        "You are my today and all of my tomorrows."
+                    </p>
+                </div>
+
+                <div class="reasons">
+                    <h2>What This Means to Me 💖</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <h3>🌅 Every Morning</h3>
+                            <p>I'll wake up excited knowing I get to talk to you, see you, and be with you.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <h3>☀️ Every Day</h3>
+                            <p>I'll cherish every moment, every conversation, every smile we share together.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <h3>🌙 Every Night</h3>
+                            <p>I'll fall asleep grateful for you and dream of our beautiful future together.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quote-section">
+                    <p class="quote-text">
+                        "I have found the one whom my soul loves."
+                    </p>
+                </div>
+
+                <div class="reasons">
+                    <h2>My Promises to You 🌹</h2>
+                    <div class="promise-grid">
+                        <div class="promise-card">
+                            <div class="promise-icon">🤗</div>
+                            <h3>Always Support You</h3>
+                            <p>I'll be your biggest cheerleader, always believing in you and your dreams.</p>
+                        </div>
+                        <div class="promise-card">
+                            <div class="promise-icon">😂</div>
+                            <h3>Make You Laugh</h3>
+                            <p>I'll do my best to keep that beautiful smile on your face every single day.</p>
+                        </div>
+                        <div class="promise-card">
+                            <div class="promise-icon">💝</div>
+                            <h3>Cherish You</h3>
+                            <p>I'll treasure every moment with you and never take your presence for granted.</p>
+                        </div>
+                        <div class="promise-card">
+                            <div class="promise-icon">🎁</div>
+                            <h3>Surprise You</h3>
+                            <p>I'll keep finding new ways to show you how special you are to me.</p>
+                        </div>
+                        <div class="promise-card">
+                            <div class="promise-icon">👂</div>
+                            <h3>Listen to You</h3>
+                            <p>Your thoughts, feelings, and dreams matter to me more than anything.</p>
+                        </div>
+                        <div class="promise-card">
+                            <div class="promise-icon">🌟</div>
+                            <h3>Grow With You</h3>
+                            <p>We'll face life's adventures together, becoming better versions of ourselves.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quote-section">
+                    <p class="quote-text">
+                        "I love you more than I have ever found a way to say to you."
+                    </p>
+                </div>
+
+                <div class="final-message">
+                    <h2>Happy Valentine's Day, Puja! 🌹</h2>
+                    <div class="letter">
+                        <p>Thank you for saying yes. Thank you for being you. Thank you for making my life so beautiful.</p>
+                        <p style="margin-top: 20px;"><span class="highlight">I can't wait to celebrate with you!</span></p>
+                    </div>
+                    <div class="big-heart">💕💖💕</div>
+                </div>
+            </div>
+
+            <footer>
+                <p>This is just the beginning of our beautiful story together 💕</p>
+                <p style="margin-top: 10px;">With all my love, always 🌹</p>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Success Popup -->
+    <div class="popup" id="popup">
+        <div class="popup-content">
+            <div class="popup-hearts">💕💖💕</div>
+            <h2>She Said YES!</h2>
+            <p>Puja, you just made this the most magical moment ever! 🎉</p>
+            <p style="margin-top: 20px; font-size: 1.1rem;">Get ready for something special... 💖</p>
+        </div>
+    </div>
+
+    <!-- Hidden Audio Element -->
+    <audio id="bgMusic" loop>
+        <source src="until-i-found-you.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script>
+        // Create floating hearts background
+        const heartsContainer = document.getElementById('heartsContainer');
+        const heartEmojis = ['💕', '💖', '💗', '💝', '💘', '❤️', '🌹', '✨', '🌸', '🦋', '🎀'];
+        
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.textContent = heartEmojis[Math.floor(Math.random() * heartEmojis.length)];
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDuration = (Math.random() * 10 + 10) + 's';
+            heart.style.animationDelay = Math.random() * 5 + 's';
+            heartsContainer.appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 20000);
+        }
+
+        // Create hearts periodically
+        setInterval(createHeart, 600);
+        
+        // Create initial hearts
+        for (let i = 0; i < 20; i++) {
+            setTimeout(createHeart, i * 150);
+        }
+
+        // Button interactions
+        const yesBtn = document.getElementById('yesBtn');
+        const noBtn = document.getElementById('noBtn');
+        const popup = document.getElementById('popup');
+        const page1 = document.getElementById('page1');
+        const page2 = document.getElementById('page2');
+        const bgMusic = document.getElementById('bgMusic');
+        
+        let musicStarted = false;
+
+        yesBtn.addEventListener('click', () => {
+            popup.style.display = 'flex';
+            createFireworks();
+            
+            // Create celebration hearts
+            for (let i = 0; i < 50; i++) {
+                setTimeout(createHeart, i * 50);
+            }
+            
+            // Transition to page 2 after popup
+            setTimeout(() => {
+                popup.style.display = 'none';
+                page1.classList.remove('active');
+                page2.classList.add('active');
+                
+                // Scroll to top smoothly
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+                
+                // Create more celebration hearts on page 2
+                for (let i = 0; i < 30; i++) {
+                    setTimeout(createHeart, i * 100);
+                }
+                
+                // Set up scroll listener for music on page 2
+                setupMusicOnScroll();
+            }, 3000);
+        });
+        
+        // Function to play music when user scrolls on page 2
+        function setupMusicOnScroll() {
+            const scrollHandler = () => {
+                if (!musicStarted && page2.classList.contains('active')) {
+                    bgMusic.play().then(() => {
+                        musicStarted = true;
+                        console.log('Music started playing');
+                    }).catch(err => {
+                        console.log('Music autoplay prevented, will retry on next scroll');
+                    });
+                    
+                    // Remove listener once music starts
+                    if (musicStarted) {
+                        window.removeEventListener('scroll', scrollHandler);
+                    }
+                }
+            };
+            
+            window.addEventListener('scroll', scrollHandler);
+            
+            // Also try to play immediately when page 2 appears
+            setTimeout(() => {
+                bgMusic.play().then(() => {
+                    musicStarted = true;
+                    console.log('Music started playing automatically');
+                }).catch(err => {
+                    console.log('Music autoplay prevented, waiting for user scroll');
+                });
+            }, 500);
+        }
+
+        noBtn.addEventListener('click', () => {
+            const messages = [
+                "But Puja, we would be perfect together! 🥺",
+                "Just imagine all the beautiful moments we'll share! 💕",
+                "I promise to make every day special for you! 🌟",
+                "Please? You mean the world to me! 💖",
+                "My heart is saying you're the one... 💔",
+                "I won't give up on us, Puja! 💪💕",
+                "Think about all the adventures we'll have! 🎭",
+                "You're worth every bit of patience! 🌹"
+            ];
+            
+            const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+            alert(randomMessage);
+            
+            // Make the yes button bigger and more attractive
+            const currentSize = parseFloat(getComputedStyle(yesBtn).fontSize);
+            yesBtn.style.fontSize = (currentSize * 1.1) + 'px';
+            yesBtn.style.padding = (parseFloat(getComputedStyle(yesBtn).paddingTop) * 1.1) + 'px ' + 
+                                   (parseFloat(getComputedStyle(yesBtn).paddingLeft) * 1.1) + 'px';
+            
+            // Make yes button pulse
+            yesBtn.style.animation = 'heartbeat 0.5s ease-in-out 3';
+        });
+
+        // Close popup on click
+        popup.addEventListener('click', (e) => {
+            if (e.target === popup) {
+                popup.style.display = 'none';
+                page1.classList.remove('active');
+                page2.classList.add('active');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        });
+
+        // Fireworks effect
+        function createFireworks() {
+            const colors = ['#f43f5e', '#ec4899', '#fb7185', '#fda4af', '#d4af37'];
+            
+            for (let i = 0; i < 8; i++) {
+                setTimeout(() => {
+                    const x = Math.random() * window.innerWidth;
+                    const y = Math.random() * window.innerHeight * 0.5;
+                    
+                    for (let j = 0; j < 30; j++) {
+                        const firework = document.createElement('div');
+                        firework.className = 'firework';
+                        firework.style.left = x + 'px';
+                        firework.style.top = y + 'px';
+                        firework.style.background = colors[Math.floor(Math.random() * colors.length)];
+                        
+                        const angle = (Math.PI * 2 * j) / 30;
+                        const velocity = 100 + Math.random() * 100;
+                        const tx = Math.cos(angle) * velocity;
+                        const ty = Math.sin(angle) * velocity;
+                        
+                        firework.style.setProperty('--tx', tx + 'px');
+                        firework.style.setProperty('--ty', ty + 'px');
+                        firework.style.animation = 'firework-explode 1s ease-out forwards';
+                        
+                        document.body.appendChild(firework);
+                        
+                        setTimeout(() => firework.remove(), 1000);
+                    }
+                }, i * 400);
+            }
+        }
+
+        // Add sparkle effect on mouse move
+        let lastSparkle = 0;
+        const sparkleEmojis = ['✨', '💫', '⭐', '🌟', '💖', '💕'];
+        document.addEventListener('mousemove', (e) => {
+            const now = Date.now();
+            if (now - lastSparkle > 80) {
+                lastSparkle = now;
+                const sparkle = document.createElement('div');
+                sparkle.textContent = sparkleEmojis[Math.floor(Math.random() * sparkleEmojis.length)];
+                sparkle.style.position = 'fixed';
+                sparkle.style.left = e.clientX + 'px';
+                sparkle.style.top = e.clientY + 'px';
+                sparkle.style.pointerEvents = 'none';
+                sparkle.style.fontSize = (Math.random() * 10 + 15) + 'px';
+                sparkle.style.zIndex = '9999';
+                sparkle.style.animation = 'fade-out 1.2s ease-out forwards';
+                document.body.appendChild(sparkle);
+                
+                setTimeout(() => sparkle.remove(), 1200);
+            }
+        });
+
+        // Add fade out animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes fade-out {
+                0% {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+                100% {
+                    opacity: 0;
+                    transform: translateY(-20px);
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
